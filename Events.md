@@ -39,3 +39,18 @@ FoodItem:
 ```onAttackEntity``` -> ```Entity $victim, Item $item```<br>
 ```onConsume``` -> ```Living $consumer, Item $item```<br>
 ```onBroken``` -> ```Item $item```<br>
+
+<h3>How to create an event when creating an item ! ⚡</h3>
+
+Let’s take the example when creating a  ```BasicItem```
+```PHP
+$item = new BasicItem(new ItemIdentifier(1000,0),"name", "texture name in texture_item.json", /*max stack size:*/16);
+
+// arguments are mandatory not to cause a crash /!\
+$item->setInteractListener(function(Player $player, Block $replace, Block $clicked, int $face, Vector3 $clickVector, Item $item): {
+   $player->sendMessage("You’re interacting with your item !");
+});
+
+$item->addToServer();
+```
+In this example, the player who clicks on the custom item will receive a message 'You’re interacting with your item! ' 🎊
