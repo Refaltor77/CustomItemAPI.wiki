@@ -14,7 +14,7 @@ use Refaltor\CustomItemAPI\Items\BasicItem;
 ```
 CustomItemAPI allows an item creation some items:
 ```PHP
-$item = new BasicItem(new ItemIdentifier(1000,0),"name", "texture name in texture_item.json", 16);
+$item = new BasicItem(new ItemIdentifier(1000,0),"name", "texture name in texture_item.json", /*max stack size*/16);
 $item->addToServer();
 ```
 Any item creations must be called in the method ```PluginBase::onLoad()``` to be saved in the API cache.
