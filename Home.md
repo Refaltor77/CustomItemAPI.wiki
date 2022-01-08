@@ -1,4 +1,4 @@
-<h1 align="center">🎊 Bienvenue sur le wiki de CustomItemAPI 🎊</h1>
+<h1 align="center">🎊 Welcome to the CustomItemAPI wiki 🎊</h1>
 <h3>Let’s start by creating our first item ! ❤️</h3>
 
 To create our first item, you will first need to install the plugin in .phar then put it on your server to have access to the features 😜<br>
