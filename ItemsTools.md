@@ -16,7 +16,7 @@ Above all, you will need the use necessary to instantiate the object ```PickaxeI
 To create our first pick we put the following code dans la méthode ```PluginBase::onLoad()```:
 
 ```PHP
-$item = new PickaxeItem(new ItemIdentifier($id, $meta), $name, $tier, $mining_efficiency, $texture_path);
+$item = new PickaxeItem(new ItemIdentifier($id, $meta), $name, $tier, $mining_efficiency, $durability, $texture_path);
 $item->addToServer();
 ```
 
