@@ -1,4 +1,4 @@
-<h1 align="center">⛏️ Creates a tool ⛏️</h1>
+<h1 align="center">⛏️ Creates a Food⛏️</h1>
 <h3>Let’s create our first custom apple ! 🎊</h3>
 
 To create a applein this example, it is as easy as creating a basic item<br>
